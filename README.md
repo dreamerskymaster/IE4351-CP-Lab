@@ -1,5 +1,10 @@
 # IE 4351 — Cyber-Physical & Advanced Manufacturing Labs
 
+[![Launch Video](https://img.shields.io/badge/Launch%20Video-MP4-ff0055?style=for-the-badge&logo=youtube&logoColor=white)](brag-output/brag.mp4)
+
+![Demo](docs/demo.gif)
+
+
 > **Northeastern University · MIE Department**
 > Interactive, slide-based laboratory materials for **IE 4351: Cyber-Physical Manufacturing**.
 
