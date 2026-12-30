@@ -1,166 +1,47 @@
-# IE 4351 — Cyber-Physical & Advanced Manufacturing Labs
+# IE4351-CP-Lab
 
-[![Launch Video](https://img.shields.io/badge/Launch%20Video-MP4-ff0055?style=for-the-badge&logo=youtube&logoColor=white)](brag-output/brag.mp4)
+Interactive slide-based lab materials for the IE 4531 Cyber-Physical Manufacturing course, for students, lab leads, and instructors.
 
-![Demo](docs/demo.gif)
+<!-- demo GIF: add docs/demo.gif here -->
 
-
-> **Northeastern University · MIE Department**
-> Interactive, slide-based laboratory materials for **IE 4351: Cyber-Physical Manufacturing**.
-
----
-
-## 🗂️ Repository Structure
-
-```
-IE4351/
-├── index.html                       # Central navigation hub (start here)
-├── lab1.html                        # Lab 1: Cyber-Physical Manufacturing & Industry 4.0
-├── lab2.html                        # Lab 2: Subtractive Manufacturing (CNC Milling)
-├── lab3a.html                       # Lab 3A: Additive Manufacturing (FDM 3D Printing)
-├── lab3b.html                       # Lab 3B: Laser Manufacturing (Laser Engraving)
-├── lab4.html                        # Lab 4: Online Robot Programming (UR5e)
-├── offline_robot_programming_lab.html  # Lab 5: Offline Robot Programming (OCTOPUZ)
-├── mie_lab_safety_guide.html        # MIE Lab Safety Guide
-├── vlab-install-guidance.html       # COE VLAB / OCTOPUZ Installation Guide
-└── img_*.png                        # AI-generated photorealistic equipment images
+```bash
+python3 -m http.server 8000
 ```
 
----
+## What it does
 
-## 🏠 Navigation Hub
+- Provides a central hub (`index.html`) that links every lab session, the MIE Lab Safety Guide, and the VLAB install guide.
+- Covers six slide decks: Lab 1 on the Festo CP Factory, Lab 2 on CNC milling, Lab 3A on FDM 3D printing, Lab 3B on laser engraving, Lab 4 on online robot programming with the UR5e, and Lab 5 on offline robot programming with OCTOPUZ.
+- Includes mandatory safety orientation material and step-by-step VLAB / OCTOPUZ setup instructions.
+- Navigates slides with keyboard arrow keys or on-screen buttons, with progress bars, embedded countdown timers, and a responsive dark and light theme.
+- Runs fully offline from plain HTML, CSS, and JavaScript. No build step, server, or internet connection is needed.
+- Ships eight AI-generated equipment images in the repository root for visual context.
 
-Open **[`index.html`](index.html)** in any modern browser to access the central dashboard. All lab sessions are reachable from there — no server or build step required.
+## How it works
 
----
+- Pure HTML, CSS, and vanilla JavaScript. Each lab is one self-contained HTML file: `index.html`, `lab1.html`, `lab2.html`, `lab3a.html`, `lab3b.html`, `lab4.html`, `offline_robot_programming_lab.html`, `mie_lab_safety_guide.html`, and `vlab-install-guidance.html`.
+- Equipment images are `img_*.png` files in the same folder as the HTML files. They must stay together for the pages to display correctly.
+- Slides use arrow key and button navigation with CSS transitions. Hero slides use the `.hero-image-wrapper` and `.hero-image-overlay` classes.
+- Supporting files include `Subtractive Manufacturing Lab Tutorial.pdf`, `Lab 2.jpg`, `docs/demo.gif`, and the launch video in `brag-output/`.
+- `.github/workflows/static.yml` deploys the static content to GitHub Pages on pushes to `main`.
 
-## 📚 Laboratory Presentations
+## Run it locally
 
-Each lab is a self-contained, interactive slide deck navigated with keyboard arrow keys or on-screen buttons.
+Open `index.html` in any modern browser. You can also start a local server:
 
-### ⚙️ [Lab 1 — Cyber-Physical Manufacturing](lab1.html)
-**Equipment:** Festo CP Factory  
-Topics covered:
-- Industry 4.0 and Smart Manufacturing principles
-- Cyber-Physical Systems (CPS) and the Industrial Internet of Things (IIoT)
-- Modular, networked production architecture
-- Manufacturing Execution Systems (MES)
-- Integration of heterogeneous manufacturing equipment
+```bash
+cd IE4351-CP-Lab
+python3 -m http.server 8000
+```
 
----
+Then open http://localhost:8000 in a browser.
 
-### 🔧 [Lab 2 — Subtractive Manufacturing](lab2.html)
-**Equipment:** Emco Concept Mill 105  
-Topics covered:
-- Workplace safety & shop attire
-- Machine components (spindle, ATC, precision slides)
-- Coordinate systems (X, Y, Z axes) and work zero points
-- G-Code fundamentals and CAM programming with Fusion 360
+## Project context
 
----
+Northeastern University, MIE Department. Course materials created and maintained by Ajith Srikanth. The repo name and earlier README say IE 4351; the slide decks label the course IE 4531.
 
-### 🖨️ [Lab 3A — Additive Manufacturing](lab3a.html)
-**Equipment:** Stratasys F170 (FDM)  
-Topics covered:
-- FDM process and material selection (PLA, ABS, ASA)
-- Support strategies and build orientation
-- GrabCAD Print workflow from CAD model to print job
-- Post-processing and support removal
+## License
 
----
+No license file yet.
 
-### 🔆 [Lab 3B — Laser Manufacturing](lab3b.html)
-**Equipment:** Gravotech LS900 CO₂ Laser  
-Topics covered:
-- Laser engraving vs. laser cutting principles
-- Power, speed, and resolution settings
-- Gravotech Laser Designer workflow
-- Engraving the Northeastern logo and personal design onto a leather coaster
-
----
-
-### 🦾 [Lab 4 — Online Robot Programming](lab4.html)
-**Equipment:** Universal Robots UR5e (6-axis collaborative arm)  
-Topics covered:
-- Robot safety and collaborative operation modes
-- PolyScope teach pendant navigation
-- Waypoint creation and program flow
-- Part-transfer task: cell phone case from carrier to assembly fixture
-
----
-
-### 🖥️ [Lab 5 — Offline Robot Programming](offline_robot_programming_lab.html)
-**Software:** OCTOPUZ (via COE VLAB)  
-**Equipment simulated:** UR5e + FANUC CR-7iA/L  
-Topics covered:
-- Digital twin workcell construction
-- Offline program creation, simulation, and collision detection
-- Multi-robot workflow orchestration
-- Post-processing and virtual commissioning
-
----
-
-### 🛡️ [MIE Lab Safety Guide](mie_lab_safety_guide.html)
-Mandatory pre-lab safety orientation covering:
-- Personal Protective Equipment (PPE) requirements
-- Machine-specific hazard protocols
-- Emergency procedures and lab conduct rules
-
----
-
-### 💻 [VLAB / OCTOPUZ Installation Guide](vlab-install-guidance.html)
-Step-by-step setup instructions for accessing the COE Virtual Lab to run OCTOPUZ from any device (on-campus or remote).
-
----
-
-## ✨ Features
-
-| Feature | Details |
-|---|---|
-| **Interactive Slides** | Keyboard arrow key navigation, smooth CSS transitions |
-| **Photorealistic Assets** | 8 AI-generated equipment images for professional visual context |
-| **Embedded Timers** | Built-in countdown timers for lab leads |
-| **Progress Indicators** | Slide progress bars for at-a-glance pacing |
-| **Glassmorphic UI** | Modern dark/light design system with gradient accents |
-| **Zero Dependencies** | Pure HTML + CSS + JS — open any file directly in a browser |
-| **Evergreen Content** | No semester-specific dates or cohort references — reuse as-is |
-
----
-
-## 🖼️ Image Assets
-
-All `img_*.png` files are AI-generated photorealistic renders of the physical equipment used in each lab. They must remain in the same directory as the HTML files to display correctly.
-
-| File | Used In |
-|---|---|
-| `img_hub_hero.png` | `index.html` hero banner |
-| `img_lab1_cp_factory.png` | `lab1.html` title slide |
-| `img_lab2_cnc_mill.png` | `lab2.html` title & equipment slides |
-| `img_lab3a_3d_printer.png` | `lab3a.html` title slide |
-| `img_lab3b_laser_cutter.png` | `lab3b.html` title slide |
-| `img_lab4_robot_arm.png` | `lab4.html` title slide |
-| `img_vlab_octopuz.png` | `vlab-install-guidance.html` & `offline_robot_programming_lab.html` |
-| `img_safety_ppe.png` | `mie_lab_safety_guide.html` |
-
----
-
-## 🚀 Usage
-
-1. **Clone or download** this repository.
-2. Keep all files in the **same directory** (images must be co-located with the HTML files).
-3. Open **`index.html`** in any modern browser (Chrome, Firefox, Edge, Safari).
-4. No build step, server, or internet connection is required.
-
-> **For faculty:** All semester-specific content (dates, section numbers, cohort names) has been removed. These materials are ready for direct reuse in any future semester without modification.
-
----
-
-## 🏗️ Technical Notes
-
-- **Navigation:** Arrow keys (`←` / `→`) or the on-screen prev/next buttons advance slides.
-- **Responsive:** Layouts adapt to projector (16:9), laptop, and tablet viewports.
-- **Slide CSS classes:** Hero images use `.hero-image-wrapper` and `.hero-image-overlay` — reuse these for any new slides you add.
-
----
-
-*Created and maintained by **Ajith Srikanth** · MIE Department, Northeastern University*
+Built by [Ajith Srikanth](https://manufx.vercel.app) · [GitHub](https://github.com/dreamerskymaster)
